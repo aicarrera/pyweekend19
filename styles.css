@@ -24,6 +24,13 @@ h3{font-size:.9rem;color:#b8ddff;line-height:1.8}
 .button{border-radius:0;border:2px solid #ffea9e;box-shadow:4px 4px 0 #79551d;padding:.85rem 1.15rem}
 .button.secondary{background:#282044;border-color:#a18ce0;box-shadow:4px 4px 0 #4d387b}
 .button:hover{background:#ffe59a;color:#171128;transform:translateY(-2px)}
+.delivery-deadline{margin:1rem 0 0;color:#ff939c;font-weight:800}
+.delivery-deadline time{color:inherit}
+.button.delivery-button{font-size:1.15rem;padding:.95rem 1.4rem}
+.button.form-button{background:#b8213d;color:#fff;border-color:#ff939c;box-shadow:4px 4px 0 #680f2a}
+.button.form-button:hover{background:#9e1933}
+.form-button-hint{display:block;font-size:.85rem;line-height:1.2}
+.form-button-hint span{font-size:1.1em}
 section{padding:3.6rem 0;border-bottom:2px solid #33294e;scroll-margin-top:1rem}
 .feature{max-width:70rem}.feature>div{max-width:78ch}
 .panel{border-radius:0;border:2px solid #66508d;box-shadow:5px 5px 0 #09071c;padding:1.6rem;background:linear-gradient(135deg,#29204c,#1b193a)}

@@ -20,7 +20,14 @@
 <main id="contenido">
 <div class="hero">
 <img class="banner" src="assets/banner.png" width="2172" height="724" alt="PyWeekend, 19.ª edición: calle ecuatoriana en pixel art con Cantuña, diablos y la Dama Tapada" fetchpriority="high">
-<div class="wrap"><p class="tag">19.ª edición · ESPOL · 100 % virtual</p><h1>Leyendas urbanas del Ecuador</h1><p class="intro">Adapten una leyenda ecuatoriana a un juego de rol original en Godot. Creen una historia que se pueda jugar de principio a fin en 10 a 15 minutos.</p><a class="button" href="#fechas">Ver fechas clave</a><a class="button secondary" href="#entrega">Preparar mi entrega</a></div>
+<div class="wrap">
+<p class="tag">19.ª edición · ESPOL · 100 % virtual</p>
+<h1>Leyendas urbanas del Ecuador</h1>
+<p class="intro">Adapten una leyenda ecuatoriana a un juego de rol original en Godot. Creen una historia que se pueda jugar de principio a fin en 10 a 15 minutos.</p>
+<p class="delivery-deadline" id="plazo-entrega"><span aria-hidden="true">💣</span> Deadline · <time datetime="2026-12-13T23:55-05:00">13 de diciembre, 23:55</time></p>
+<a class="button delivery-button" href="#entrega" aria-describedby="plazo-entrega">Preparar mi entrega</a>
+<a class="button secondary" href="#fechas">Ver fechas clave</a>
+</div>
 </div>
 <section id="reto"><div class="wrap feature">
 <div><h2>El reto</h2><p>Su equipo puede recrear el relato original o reinventarlo desde el punto de vista de otro personaje. La leyenda debe seguir siendo reconocible y estar en el centro del juego.</p><p>Para empezar, pueden explorar historias como <strong>La Dama Tapada</strong> de Guayaquil, <strong>La Caja Ronca</strong> de Ibarra o <strong>Cantuña y el atrio de San Francisco</strong> en Quito. También pueden elegir otra leyenda del Ecuador.</p><p>Construyan un RPG con exploración e interacciones que hagan avanzar la historia. Desarróllenlo en <strong>Godot 4.3 o superior con GDScript</strong>, en la edición estándar.</p></div>
@@ -32,26 +39,44 @@
 <li><span class="date">19–20 nov</span><p><strong>Talleres de Godot y GitHub Pages.</strong> Consulten las <a href="#talleres">grabaciones de los talleres</a>.</p></li>
 <li><span class="date">23 nov–13 dic</span><p><strong>Desarrollo del juego.</strong> Preparen el repositorio y prueben sus avances publicados.</p></li>
 <li><time datetime="2026-12-06T23:55-05:00">6 dic · 23:55</time><p><strong>Prueba obligatoria de despliegue.</strong> Publiquen una versión preliminar jugable en GitHub Pages y registren el enlace. Una sola escena es suficiente.</p></li>
-<li><time datetime="2026-12-13T23:55-05:00">13 dic · 23:55</time><p><strong>Entrega final.</strong> El capitán registra la entrega. El repositorio queda congelado desde el cierre hasta que concluya la Final de Titanes.</p></li>
-<li><span class="date">14–15 dic</span><p><strong>Evaluación y votación del público.</strong> La votación cierra el 15 a las 23:55.</p></li>
+<li><time datetime="2026-12-13T23:55-05:00">13 dic · 23:55</time><p><strong><a href="#entrega">Entrega final</a>.</strong> El capitán registra la entrega. El repositorio queda congelado desde el cierre hasta que concluya la Final de Titanes.</p></li>
+<li><span class="date">14–15 dic</span><p><strong>Evaluación y <a href="#favorito">votación del público</a>.</strong> La votación cierra el 15 a las 23:55.</p></li>
 <li><time datetime="2026-12-17">17 dic</time><p><strong>Anuncio de finalistas.</strong> Clasifican los seis juegos mejor calificados por los jueces y el favorito del público.</p></li>
 <li><time datetime="2026-12-18">18 dic</time><p><strong>Final de Titanes.</strong> Los finalistas presentan su juego en una sesión virtual.</p></li>
 </ol>
-<p class="callout" id="directrices"><strong>Obligatorio: registrar la prueba hasta el 6 de diciembre a las 23:55.</strong> Sin este registro no podrán realizar la entrega final. Consulten las directrices enviadas a los equipos inscritos para acceder a los formularios de prueba y entrega; sus enlaces aún no están disponibles en este sitio.</p>
+<p class="callout" id="directrices"><strong>Obligatorio: registrar la prueba hasta el 6 de diciembre a las 23:55.</strong> Sin este registro no podrán realizar la entrega final. El formulario de la prueba está en las directrices enviadas a los equipos inscritos.</p>
 </div></section>
-<section id="entrega"><div class="wrap"><h2>Lista de entrega</h2><p>Marquen cada paso mientras preparan su proyecto.</p>
+<section id="entrega"><div class="wrap"><h2>Entrega final</h2>
+<p>El capitán del equipo debe registrar la entrega hasta el <time datetime="2026-12-13T23:55-05:00">domingo 13 de diciembre a las 23:55</time> (hora de Ecuador continental).</p>
+<p><a class="button form-button" href="https://forms.gle/W44Zdnvjt7Hrm2L36">¡Registrar mi entrega ahora! <span class="form-button-hint" aria-hidden="true"><span>→</span> Clic aquí</span></a></p>
 <div class="grid cards">
 <div class="panel"><h3>Repositorio y versión web</h3><ul class="checks">
 <li><label><input type="checkbox"><span>Un repositorio público, creado por el capitán, con todos los integrantes como colaboradores y el proyecto fuente completo de Godot.</span></label></li>
 <li><label><input type="checkbox"><span>Exportación web en <code>/docs/index.html</code> con <strong>Thread Support</strong> desactivado. Prueben el juego publicado en Chrome o Edge de escritorio.</span></label></li>
 <li><label><input type="checkbox"><span><code>README.md</code> con nombre del juego, leyenda, enlace jugable, integrantes y usuarios de GitHub, controles, créditos y licencias.</span></label></li>
+<li><label><input type="checkbox"><span>Release <code>v1.0-pyweekend</code> con el ejecutable de Windows adjunto en un ZIP. Tengan a mano el enlace al release y el hash del commit indicado en el anexo de las bases.</span></label></li>
 </ul></div>
-<div class="panel"><h3>Versión final y registro</h3><ul class="checks">
-<li><label><input type="checkbox"><span>Release <code>v1.0-pyweekend</code> con el ejecutable de Windows adjunto en un ZIP.</span></label></li>
-<li><label><input type="checkbox"><span>Video promocional en Instagram de máximo un minuto, etiquetando a <a href="https://www.instagram.com/pyweekend_fdp/">@pyweekend_fdp</a>.</span></label></li>
-<li><label><input type="checkbox"><span>Formulario final con enlaces al repositorio, al juego, al release y al video. Incluyan el hash del commit del release, como indica el anexo de las bases. Consulten las directrices para acceder al formulario.</span></label></li>
+<div class="panel"><h3>Qué pide el formulario</h3>
+<p>El nombre de cada archivo adjunto debe empezar con el nombre del equipo en minúsculas.</p>
+<ul class="checks">
+<li><label><input type="checkbox"><span>Enlace público y probado del videojuego en GitHub Pages.</span></label></li>
+<li><label><input type="checkbox"><span>Enlace al repositorio público con el código fuente.</span></label></li>
+<li><label><input type="checkbox"><span>Archivo ZIP con el ejecutable del videojuego.</span></label></li>
+<li><label><input type="checkbox"><span>Video promocional en MP4 vertical (9:16), de máximo 60 segundos.</span></label></li>
+<li><label><input type="checkbox"><span>Diapositivas de la presentación.</span></label></li>
+<li><label><input type="checkbox"><span>Usuario de Instagram del capitán (obligatorio) y usuarios de los demás integrantes para la votación del público.</span></label></li>
 </ul></div>
-</div></div></section>
+</div><p>Consulten las fechas y la puntuación de la <a href="#favorito">votación de Favorito del público</a>.</p>
+</div></section>
+<section id="favorito"><div class="wrap"><h2>Favorito del público</h2>
+<p>El juego con más puntos en Instagram pasa directo a la Final de Titanes. La organización publicará los videos de la entrega final como reels en colaboración con cada equipo.</p>
+<ol class="timeline">
+<li><time datetime="2026-12-14T08:00-05:00">14 dic · 08:00</time><p>Se publican los reels oficiales en <a href="https://www.instagram.com/pyweekend_fdp/">@pyweekend_fdp</a>. Acepten la invitación de colaboración antes de las 12:00 y manténganla activa.</p></li>
+<li><time datetime="2026-12-15T23:55-05:00">15 dic · 23:55</time><p>Cierra la votación. Compartan el reel oficial y pidan Me gusta y reposts.</p></li>
+<li><time datetime="2026-12-16">16 dic</time><p>Se anuncia el juego ganador en Instagram.</p></li>
+</ol>
+<p class="callout"><strong>Cada Me gusta vale 1 punto y cada repost vale 2.</strong> Cuentan en el reel oficial y sus historias desde la publicación hasta el cierre. Cada cuenta puede dar un Me gusta y hacer un repost por juego. Los comentarios no suman puntos. Los Me gusta comprados o los bots descalifican al equipo.</p>
+</div></section>
 <section id="talleres"><div class="wrap"><h2>Grabaciones de los talleres</h2><div class="grid cards">
 <article class="panel"><h3>Jueves 19 de noviembre</h3><a href="https://youtu.be/cUUgXo1lJtg">Ver la grabación en YouTube</a></article>
 <article class="panel"><h3>Viernes 20 de noviembre</h3><a href="https://drive.google.com/file/d/1UpQSSM96SYhRQlKqyf0w8nyqRMhPQd73/view?usp=sharing">Ver la grabación en Google Drive</a></article>
